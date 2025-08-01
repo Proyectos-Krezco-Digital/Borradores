@@ -1,0 +1,8 @@
+
+{
+  "name": "MedScribe AI",
+  "description": "A visually stunning and high-converting landing page for MedScribe AI, an intelligent clinical assistant that transforms medical consultations. It's designed to be attractive, modern, elegant, with a distinctive AI style inspired by Google and Meta.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
